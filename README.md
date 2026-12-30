@@ -7,9 +7,10 @@ Mestre em Computação Aplicada pela USP (FFCLRP, 2025). Professor universitári
 - Artigo no PROPOR 2026 (ACL Anthology), com a ferramenta aberta Natural2SPARQL, fixada neste perfil.
 
 ## Docência e conteudismo EAD
-Produção de material, videoaulas e avaliações para Grupo Vitru, Universidade SENAI CIMATEC, Faculdade Metropolitana e Full Stack Club; docência presencial em ADS e Gestão da Tecnologia da Informação.
+Produção de material, videoaulas e avaliações para Universidade SENAI CIMATEC e Full Stack Club (atuais, com conclusão prevista em janeiro/2027); anteriormente, para Grupo Vitru e Faculdade Metropolitana (encerrados em outubro/2026). Docência presencial em ADS e Gestão da Tecnologia da Informação.
 
 ## Links
 - Lattes: http://lattes.cnpq.br/6712994514677073
 - ORCID: https://orcid.org/0009-0003-1625-9340
 - LinkedIn: https://www.linkedin.com/in/hebercastro
+- Credly: https://www.credly.com/users/heber-castro.40de9f23
